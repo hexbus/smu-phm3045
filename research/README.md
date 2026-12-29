@@ -41,6 +41,21 @@ My file has 6K at `>6000` and 6K at `>8000`, with a 2K gap. GROM 3 has the BASIC
 
 All 6,144 bytes of GROM 4 match the same area in *Statistics*, PHM 3014. MAME lists the same hash for both cartridges in `hash/ti99_cart.xml` and questions the SMU dump or its CRC. Those copies could have come from the same read.
 
+I traced both menus and all ten lessons in JS99'er. The instruction at `>6906` in GROM 3 read data from GROM 4 on every load. I saw it read that GROM again when I used `CALL PCHECK` to save my Ohm's law lesson. I didn't see the TI execute any GPL instructions in GROM 4 during those tests.
+
+### What happens if I leave GROM 4 out?
+
+I ran each original disk twice in JS99'er, changing only the cartridge image. With GROM 4 omitted, the emulator returned zero for reads from that area. I left the chips in my cartridge alone.
+
+| Disk | Both GROMs | GROM 3 only |
+|---|---|---|
+| SMUDATA1 | Menu for programs 1-5 | `* INCORRECT STATEMENT IN 150` |
+| SMUDATA2 | Menu for programs 6-10 | `* BAD NAME IN 16790` |
+
+Both disks still loaded `DSK1.MAIN`. Neither got as far as reading `DSK1.SMUDAT` for the logo. The part that caught my eye was the line number on disk 2. [That menu](../smu/listings/MAIN2.bas) ends at line 480. There is no line 16790.
+
+That tells me the original course depends on the contents of GROM 4. It doesn't tell me whether TI intended it as copy protection.
+
 I'd like to read `>8000` through `>97FF` again on my cartridge. The SHA-1 to compare is `abcca5a95e0d0a938af280183767384278281097`.
 
 [SMU](../smu/README.md) · [BASIC Support](../basic-support/README.md)
