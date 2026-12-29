@@ -1,4 +1,4 @@
-# What's in the SMU cartridge?
+# SMU - PHM 3045 - What's in the SMU cartridge?
 
 I knew there was some TI BASIC in SMU's *Circuit Analysis I*. I didn't realize I could follow the whole course right down to the statements that draw the wires.
 
