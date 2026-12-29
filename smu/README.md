@@ -41,6 +41,16 @@ Do the math on line 270. That's 8220, or `>201C` in hex. Line 280 calls a GPL ro
 
 How do you select 10 on [disk 2](listings/MAIN2.bas)? Look at lines 430–480. After you press 1 the menu waits for the zero, sets `N` to 58 and goes back to line 410. `STR$(N-48)` gives it the two characters it needs.
 
+## What's Statistics doing in my SMU cartridge?
+
+When I compared my SMU dump with TI's *Statistics* cartridge (PHM 3014), all 6K of GROM 4 matched. So I tried leaving that GROM out in JS99'er.
+
+The TI still gave me **DISKETTE PROGRAM** and read `DSK1.MAIN`. Neither disk made it to the SMU menu.
+
+SMU appears to use the Statistics GROM as a lookup table when it saves and loads BASIC programs. Was that TI's way of copy protecting the course? **That's my theory.** I haven't found anything from TI that says why they did it.
+
+[Here's what happened with each disk](../research/README.md#about-that-second-grom).
+
 ## The BASIC listings
 
 | Disk 1 | Circuits | Disk 2 | Circuits |
