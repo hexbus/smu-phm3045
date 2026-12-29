@@ -1,0 +1,29 @@
+{
+  "PHM3045": "f19ac0bc81eec2481587d8f7f860036a3769079666f137ae9f417eb114ce1e85",
+  "disks": [
+    {
+      "sha256": "d9ab1b267e2c42bf265bd856c831e15d8afd90e4c97e6378be50667e1e9d818e",
+      "files": {
+        "CA_1": "2c9538766f91502d9dc72c3f683abdb2e54173f079d52fb9af14455533475979",
+        "CA_2": "c2e257cfded06a857c3beafc7b205220eb27cfae8f2670a65b2220517fc87583",
+        "CA_3": "7df533f0d6a27b9eb0381ad7f6999abcb021bae8b0c6b2875676f82384ea3d5d",
+        "CA_4": "db55047ff5efaaa269b3c682380436e76899fe65b7dad689c26b2885cafcabce",
+        "CA_5": "9c45d00e0fff379eb0e473a5b4fa94e70c3ba9431723fe38406b1c938a533b11",
+        "MAIN": "55b8ee156a4aeb1f33149b343d83863f0ad2a77a74bfaba8e8870f87c0f15c3d",
+        "SMUDAT": "7ee6bc55b623bc0f71376dbe718f91b456dd292a36b6504a2e582673db5726e9"
+      }
+    },
+    {
+      "sha256": "e028b82564fa042e0b12eded39f4a5dcdd841f0ad8c7ec6645c80a303ec801e5",
+      "files": {
+        "CA_10": "440a6dd1f5508101e78baaea857a206ee9421d6ebba01c106e257e311787ecfd",
+        "CA_6": "eabf85d8fbd1995209a03d097decbd442991150708fcd3289a93f9e40b11e7d0",
+        "CA_7": "97cb3802d5a41fd4a761f97117d925f1aafc98c87d49e4f8f344631eb14bef92",
+        "CA_8": "19c0e095db38ee7ac8da93fe4ac7414e57630cc4139c8b42561ea66dcf3bda57",
+        "CA_9": "9ac1bd0230d1417d9d2ab8d5a914261f48a135e0fdd3859b31b4c24f52a37ad3",
+        "MAIN": "2b10d166ea5d0543ecbd6b7c5277b4fc5d62f9fc3adb8e9b4eb3990a9a1fa2b0",
+        "SMUDAT": "7ee6bc55b623bc0f71376dbe718f91b456dd292a36b6504a2e582673db5726e9"
+      }
+    }
+  ]
+}
